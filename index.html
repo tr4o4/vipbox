@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VIPBox — Medya oynatıcı demosu</title>
+<meta name="description" content="VIPBox, Android telefon, tablet ve Android TV için medya oynatıcıdır. Bu sayfada uygulamayı televizyon ve telefon üzerinde deneyebilirsiniz. Uygulama içerik barındırmaz; içerikler yayıncı kuruluşlara aittir.">
+<meta name="theme-color" content="#050507">
+<meta property="og:title" content="VIPBox — Medya oynatıcı">
+<meta property="og:description" content="Android telefon, tablet ve Android TV için medya oynatıcı. Tarayıcıda deneyin. İçerik barındırmaz.">
+<meta property="og:image" content="assets/vipbox-icon.png">
+<link rel="icon" href="assets/vipbox-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="room" id="room">
+  <!-- Television -->
+  <div class="tv-area" id="tv-area">
+    <div class="tv" id="tv">
+      <div class="tv-bezel">
+        <div class="tv-screen" id="tv-screen">
+          <div class="app tv" id="tv-app"></div>
+          <div class="boot" id="boot">
+            <div class="line"></div>
+            <div class="box">
+              <img src="assets/vipbox-logo-stacked.svg" alt="VIPBox">
+              <div class="tag">VipDepo.Net Video Oynatıcısı</div>
+              <div class="copy"><b>VIPBox yalnızca bir medya oynatıcıdır.</b>Uygulama hiçbir film, dizi veya yayın barındırmaz, satmaz ve dağıtmaz. Oynatılan tüm içerikler yayıncı kuruluşlara ve hak sahiplerine aittir. Bu demodaki ad, afiş ve kanallar temsilidir.</div>
+              <div class="alert" role="alert">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 1.5 21h21L12 2Zm-1 7h2v6h-2V9Zm0 8h2v2h-2v-2Z"/></svg>
+                <div><b>Dikkat!</b>VipDepo.Net kuralları gereği aynı hesaba <strong>farklı IP adreslerinden</strong> ya da başka evlerdeki cihazlardan giriş yapılması hesap paylaşımı sayılır ve hesabınızın <strong>banlanmasına</strong> neden olabilir. Hesabınızı yalnızca kendi evinizde, kendi cihazlarınızda kullanın.</div>
+              </div>
+              <div class="acts">
+                <button class="bbtn primary tvf" type="button" data-b="start">Demoyu başlat</button>
+                <!-- APK bağlantısı: href değerini buraya yazın. -->
+                <a class="bbtn" id="download-link" data-b="dl" href="" rel="noopener"><svg class="android" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 9.48 19.44 6.3a.38.38 0 0 0-.66-.38l-1.86 3.22A11.5 11.5 0 0 0 12 8.1c-1.77 0-3.43.4-4.92 1.04L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52ZM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Z"/></svg>Uygulamayı indir</a>
+              </div>
+              <div class="tours">
+                <button class="bbtn tour-btn" type="button" data-b="tour"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 1h10a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm0 3v14h10V4H7Zm5 15.2a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4Z"/></svg>Telefondan Kontrol Demosu</button>
+                <button class="bbtn tour-btn" type="button" data-b="favtour"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 4.4 2.6.8-1.4 2.3-2.6 4.4-2.6 3.6 0 5.7 3.7 4.2 7.2C19.5 16.4 12 21 12 21Z"/></svg>Favoriye Ekleme Demosu</button>
+              </div>
+              <div class="keys">Kumanda: <kbd>←</kbd><kbd>↑</kbd><kbd>→</kbd><kbd>↓</kbd> gezin · <kbd>Enter</kbd> seç (basılı tut: uzun basış) · <kbd>Esc</kbd> geri — ya da fareyle tıklayın <a class="win" href="?mod=telefon" target="_blank" rel="noopener">Telefonu ayrı pencerede aç ↗</a></div>
+            </div>
+          </div>
+        </div>
+        <div class="tv-keys" role="toolbar" aria-label="Kumanda">
+          <button type="button" data-nav="start" title="Açılış ekranı" aria-label="Açılış ekranı"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20h-5.5v-5.5h-5V20H4v-9.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
+          <button type="button" data-nav="home" title="Ana sayfa" aria-label="Ana sayfa"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+          <button type="button" data-nav="back" title="Geri (Esc)" aria-label="Geri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 4.5v15L5.5 12 17 4.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
+        </div>
+        <span class="tv-led"></span>
+      </div>
+      <div class="tv-stand"></div>
+    </div>
+  </div>
+
+  <!-- Phone -->
+  <div class="phone-area" id="phone-area">
+    <div class="phone" id="phone">
+      <div class="phone-screen" id="phone-screen">
+        <div class="app phone" id="ph-app"></div>
+        <div class="navbar" role="toolbar" aria-label="Android gezinme çubuğu">
+          <button type="button" data-nav="recents" aria-label="Son uygulamalar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+          <button type="button" data-nav="home" aria-label="Ana sayfa"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+          <button type="button" data-nav="back" aria-label="Geri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 4.5v15L5.5 12 17 4.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="toast" id="toast" role="status"></div>
+
+<!-- Text for search engines and screen readers -->
+<section class="sr-only">
+  <h1>VIPBox</h1>
+  <p>VIPBox, Android telefon, tablet ve Android TV için medya oynatıcıdır. Uygulama içerik barındırmaz; içerikler yayıncı kuruluşlara aittir.</p>
+  <ul>
+    <li>Yeniler: son eklenen filmler ve diziler, yeni bölüm işaretleri.</li>
+    <li>Keşfet: film/dizi, içerik türü, yapım yeri ve sıralama filtreleri; Türkçe ve özgün adla arama.</li>
+    <li>Favoriler: gruplar, yeni bölüm bildirimi, her cihazda aynı liste.</li>
+    <li>Geçmiş: kaldığın bölüm ve dakikadan devam.</li>
+    <li>Oynatıcı: altyazı ve ses kanalı seçimi, sarma, büyük dosya desteği.</li>
+    <li>Canlı TV: Free TV, TV Her Yerde ve kendi IPTV listen; bozuk yayında otomatik alternatif.</li>
+    <li>Telefondan televizyonda oynatma ve uzaktan kontrol: sarma, durdurma, altyazı, ses dili ve ses seviyesi.</li>
+  </ul>
+</section>
+<noscript><p class="noscript">Demo için JavaScript gerekir. VIPBox yalnızca bir medya oynatıcıdır; içerikler yayıncı kuruluşlara aittir.</p></noscript>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
