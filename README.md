@@ -8,7 +8,7 @@
 
 Android telefon, tablet ve Android TV için medya oynatıcı.
 
-### [▶ Demo kullanım sayfası](https://tr4o4.github.io/vipbox)
+### [▶ Demo kullanım sayfası](https://xxx.github.io/vipbox)
 
 [Android için indir](#kurulum) · [Ekran görüntüleri](#ekran-görüntüleri)
 
@@ -33,11 +33,10 @@ Android telefon, tablet ve Android TV için medya oynatıcı.
 - [Kurulum](#kurulum)
 - [Kullanım ipuçları](#kullanım-ipuçları)
 - [Sık sorulan sorular](#sık-sorulan-sorular)
-- [Bu klasör hakkında](#bu-klasör-hakkında)
 
 ## Tarayıcıda deneyin
 
-**Demo kullanım sayfası:** <https://tr4o4.github.io/vipbox>
+**Demo kullanım sayfası:** <https://xxx.github.io/vipbox>
 
 Tanıtım sayfası, uygulamayı bir **televizyon** ve bir **telefon** üzerinde çalışıyormuş gibi gösterir. Her iki ekrandaki düğmeler gerçekten çalışır. Sayfadaki ad, afiş ve kanallar temsilidir; hiçbir sunucuya bağlanılmaz.
 
@@ -199,20 +198,3 @@ Uygulama kanalın alternatif yayınlarını sırayla dener. Hiçbiri çalışmı
 
 Şimdilik yalnızca Android sürümü vardır.
 </details>
-
-## Bu klasör hakkında
-
-Bu klasör GitHub Pages ile yayınlanan statik tanıtım sayfasını içerir; sunucu tarafı kod, sır veya kişisel veri yoktur.
-
-| Dosya | İçerik |
-| --- | --- |
-| `index.html` | Sayfa iskeleti ve açılış ekranı metinleri |
-| `assets/style.css` | Görünüm |
-| `assets/app.js` | TV/telefon demosu ve adım adım turlar |
-| `assets/icons/` | Uygulamadan alınan simgeler |
-| `assets/screenshots/` | README'deki ekran görüntüleri |
-| `.nojekyll` | GitHub Pages'in dosyaları olduğu gibi sunması için |
-
-**APK bağlantısı:** `index.html` içinde `id="download-link"` olan bağlantının `href=""` değerine APK adresini yazın. Boş kaldıkça düğme “İndirme bağlantısı yakında eklenecek.” uyarısını gösterir.
-
-Telefon görünümünü ayrı bir pencerede açmak için sayfa adresinin sonuna `?mod=telefon` ekleyin; iki pencere aynı tarayıcıda birbirine bağlanır.
