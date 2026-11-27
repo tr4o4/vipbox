@@ -8,7 +8,7 @@
 
 Android telefon, tablet ve Android TV için medya oynatıcı.
 
-### [▶ Demo kullanım sayfası](https://xxx.github.io/vipbox)
+### [▶ Demo kullanım sayfası](https://tr4o4.github.io/vipbox)
 
 [Android için indir](#kurulum) · [Ekran görüntüleri](#ekran-görüntüleri)
 
@@ -36,7 +36,7 @@ Android telefon, tablet ve Android TV için medya oynatıcı.
 
 ## Tarayıcıda deneyin
 
-**Demo kullanım sayfası:** <https://xxx.github.io/vipbox>
+**Demo kullanım sayfası:** <https://tr4o4.github.io/vipbox>
 
 Tanıtım sayfası, uygulamayı bir **televizyon** ve bir **telefon** üzerinde çalışıyormuş gibi gösterir. Her iki ekrandaki düğmeler gerçekten çalışır. Sayfadaki ad, afiş ve kanallar temsilidir; hiçbir sunucuya bağlanılmaz.
 
